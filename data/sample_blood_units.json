@@ -1,0 +1,102 @@
+[
+  {
+    "unit_id": "BT0012345678901",
+    "blood_type": "A+",
+    "collection_date": "2026-04-01",
+    "expiration_date": "2026-05-06",
+    "volume_ml": 200,
+    "storage_location": "血库-A区-01",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678902",
+    "blood_type": "A+",
+    "collection_date": "2026-04-10",
+    "expiration_date": "2026-05-15",
+    "volume_ml": 200,
+    "storage_location": "血库-A区-02",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678903",
+    "blood_type": "B+",
+    "collection_date": "2026-04-05",
+    "expiration_date": "2026-05-10",
+    "volume_ml": 200,
+    "storage_location": "血库-B区-01",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678904",
+    "blood_type": "AB+",
+    "collection_date": "2026-03-20",
+    "expiration_date": "2026-04-24",
+    "volume_ml": 200,
+    "storage_location": "血库-AB区-01",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678905",
+    "blood_type": "O-",
+    "collection_date": "2026-04-15",
+    "expiration_date": "2026-05-20",
+    "volume_ml": 200,
+    "storage_location": "血库-O区-01",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678906",
+    "blood_type": "A-",
+    "collection_date": "2026-03-01",
+    "expiration_date": "2026-04-05",
+    "volume_ml": 200,
+    "storage_location": "血库-A区-03",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678907",
+    "blood_type": "B-",
+    "collection_date": "2026-04-20",
+    "expiration_date": "2026-05-25",
+    "volume_ml": 200,
+    "storage_location": "血库-B区-02",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678908",
+    "blood_type": "O+",
+    "collection_date": "2026-04-25",
+    "expiration_date": "2026-05-30",
+    "volume_ml": 200,
+    "storage_location": "血库-O区-02",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678909",
+    "blood_type": "AB-",
+    "collection_date": "2026-04-08",
+    "expiration_date": "2026-05-13",
+    "volume_ml": 200,
+    "storage_location": "血库-AB区-02",
+    "status": "在库",
+    "storage_type": "refrigerated"
+  },
+  {
+    "unit_id": "BT0012345678910",
+    "blood_type": "A+",
+    "collection_date": "2025-12-01",
+    "expiration_date": "2026-01-05",
+    "volume_ml": 200,
+    "storage_location": "血库-过期区",
+    "status": "报废",
+    "storage_type": "refrigerated"
+  }
+]

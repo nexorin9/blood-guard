@@ -1,0 +1,72 @@
+[
+  {
+    "patient_id": "P001",
+    "name": "张三",
+    "blood_type": "A+",
+    "ward": "心内科",
+    "bed": "12床"
+  },
+  {
+    "patient_id": "P002",
+    "name": "李四",
+    "blood_type": "B+",
+    "ward": "血液科",
+    "bed": "05床"
+  },
+  {
+    "patient_id": "P003",
+    "name": "王五",
+    "blood_type": "AB+",
+    "ward": "ICU",
+    "bed": "03床"
+  },
+  {
+    "patient_id": "P004",
+    "name": "赵六",
+    "blood_type": "O-",
+    "ward": "外科",
+    "bed": "08床"
+  },
+  {
+    "patient_id": "P005",
+    "name": "钱七",
+    "blood_type": "A-",
+    "ward": "心内科",
+    "bed": "15床"
+  },
+  {
+    "patient_id": "P006",
+    "name": "孙八",
+    "blood_type": "B-",
+    "ward": "血液科",
+    "bed": "02床"
+  },
+  {
+    "patient_id": "P007",
+    "name": "周九",
+    "blood_type": "O+",
+    "ward": "内科",
+    "bed": "20床"
+  },
+  {
+    "patient_id": "P008",
+    "name": "吴十",
+    "blood_type": "AB-",
+    "ward": "ICU",
+    "bed": "07床"
+  },
+  {
+    "patient_id": "P009",
+    "name": "郑十一",
+    "blood_type": "A+",
+    "ward": "外科",
+    "bed": "11床"
+  },
+  {
+    "patient_id": "P010",
+    "name": "冯十二",
+    "blood_type": "B+",
+    "ward": "血液科",
+    "bed": "09床"
+  }
+]
